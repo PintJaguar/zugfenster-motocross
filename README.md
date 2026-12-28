@@ -2,4 +2,4 @@
 
 Zum Ausprobieren: https://pintjaguar.github.io/zugfenster-motocross/
 
-Nur das fertige Spiel. Stand 28.12.2026, 80d7b5f
+Nur das fertige Spiel. Stand 28.12.2026, 13c86ca

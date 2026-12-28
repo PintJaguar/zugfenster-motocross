@@ -1,7 +1,7 @@
 {
- "name": "Bahnstrecken Motocross",
- "short_name": "Motocross",
- "lang": "de",
+ "name": "Trainwindow Rider",
+ "short_name": "Trainwindow",
+ "lang": "en",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
